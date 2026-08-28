@@ -1,6 +1,6 @@
 # Hmin_energy-const_SDI
-Accompanying code for the paper "Randomness can be certified in energy-constrained semi-device-independent scenarios" [(arXiv:2608.27357v1)](
-https://doi.org/10.48550/arXiv.2608.27357). The GitHub repository is organized as follows:
+Accompanying code for the paper "Randomness can be certified in energy-constrained semi-device-independent scenarios" ([arXiv:2608.27357v1](
+https://doi.org/10.48550/arXiv.2608.27357)). The GitHub repository is organized as follows:
   
   1. **Hmin_dim-independent.py** - Computes a lower bound on the min-entropy for the energy-constrained semi-device-independent (SDI) quantum          randomness generation (QRNG) protocol with shared entanglement for different energy values, without making any dimension assumptions            about the underlying Hilbert spaces.
   2. **Hmin_qubit.py** - Computes a lower bound on the min-entropy for the energy-constrained SDI QRNG protocol with shared entanglement for           different energy values, under the assumption that the source generates qubit states.
